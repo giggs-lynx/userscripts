@@ -1,0 +1,22 @@
+# ⚠️ 抓包 / 逆向用的檔案，可能含 token / cookie / 個資 —— 絕對不要進版控
+*.har
+*.html
+*.htm
+
+# 抓包附帶的資源資料夾（瀏覽器「另存完整網頁」會產生 xxx_files/）
+*_files/
+
+# 私密 / 本機設定
+*.local
+*.local.*
+.env
+.env.*
+secrets.*
+
+# 工具 / 暫存
+.playwright-mcp/
+.sisyphus/
+node_modules/
+
+# macOS
+.DS_Store
